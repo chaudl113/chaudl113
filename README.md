@@ -15,7 +15,7 @@
 ```typescript
 const drake = {
     role: "Full-Stack Developer & Open Source Bounty Hunter",
-    location: "Vietnam 🇻🇳",
+
     focus: ["TypeScript", "Python", "Java", "Go"],
     currently: "Contributing to major open source projects",
     available: true,  // hire me!
@@ -32,25 +32,7 @@ const drake = {
 
 ## 🏆 Open Source Contributions
 
-<table>
-<tr>
-<td width="50%">
-
-### 🔥 Major Repos I've Contributed To
-
-| Repo | ⭐ Stars | My PRs |
-|:---|:---:|:---|
-| **storybookjs/storybook** | 90k+ | [Control inference fix](https://github.com/storybookjs/storybook/pull/34978) |
-| **keycloak/keycloak** | 34k+ | [Token exchange fix](https://github.com/keycloak/keycloak/pull/49496) |
-| **qdrant/qdrant** | 31k+ | [Read-only CLI flag](https://github.com/qdrant/qdrant/pull/9219) |
-| **highlight/highlight** | 9k+ | [Integrations page](https://github.com/highlight/highlight/pull/10494), [SvelteKit docs](https://github.com/highlight/highlight/pull/10495) |
-| **archestra-ai/archestra** | 3.7k+ | [Limits badge](https://github.com/archestra-ai/archestra), [MCP server](https://github.com/archestra-ai/archestra) |
-| **emersion/hydroxide** | 2k+ | [CalDAV server](https://github.com/emersion/hydroxide) |
-| **outerbase/starbasedb** | 1.1k+ | [Stream export](https://github.com/outerbase/starbasedb/pull/255) |
-| **moorcheh-ai/memanto** | 200+ | [Claude Code memory](https://github.com/moorcheh-ai/memanto/pull/579) |
-
-</td>
-<td width="50%">
+<div align="center">
 
 ### 🛠️ Notable Projects Built
 
@@ -65,9 +47,7 @@ const drake = {
 | **[UptimeKit](https://github.com/chaudl113/UptimeKit)** | TypeScript | Uptime monitoring dashboard |
 | **[JHipster Svelte](https://github.com/chaudl113/generator-jhipster-svelte)** | Svelte, Java | Svelte blueprint for JHipster |
 
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
@@ -132,13 +112,6 @@ const drake = {
 | 🎯 **Algora** | Active | [Profile](https://console.algora.io/profile/chaudl113) |
 | 🔥 **Opire** | Active | [Profile](https://opire.dev) |
 | 🐙 **GitHub** | Hunting | Issues & PRs |
-
-**Recent bounty activity:**
-- ✅ Stream-based DB export (starbasedb) — $500 bounty
-- ✅ Memory layer for AI agents (memanto) — $100 bounty
-- ✅ Read-only CLI flag (qdrant) — $250 bounty
-- ✅ UI component fixes (storybook) — bounty claim
-- ✅ Identity management fix (keycloak) — contribution
 
 </div>
 

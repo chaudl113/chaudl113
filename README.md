@@ -2,7 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:DA3633&height=220&section=header&text=Drake&fontSize=80&fontColor=FFFFFF&desc=Full-Stack%20Developer%20%7C%20Open%20Source%20Contributor%20%7C%20Bounty%20Hunter&descSize=18&descAlign=50&descAlignY=70&animation=fadeIn" width="100%"/>
 
-[![Upwork](https://img.shields.io/badge/Upwork-Hire%20Me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0186f2ec9b7727bbed)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chaudl113)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tnlong1214@gmail.com)
 
@@ -22,10 +21,6 @@ const drake = {
     motto: "Ship fast, break nothing, get paid."
 };
 ```
-
-- 🔭 Active contributor to **170k+ stars** worth of open source projects
-- 🏆 Bounty hunter on **Algora**, **Opire** & **GitHub Issues**
-- 💼 Freelance developer on [Upwork](https://www.upwork.com/freelancers/~0186f2ec9b7727bbed)
 - 🌱 Building tools at the intersection of **AI**, **Web** & **DevOps**
 
 ---

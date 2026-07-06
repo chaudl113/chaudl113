@@ -14,7 +14,7 @@
 
 ```typescript
 const drake = {
-    role: "Full-Stack Developer & Open Source Bounty Hunter",
+    role: "Full-Stack Developer",
 
     focus: ["TypeScript", "Python", "Java", "Go"],
     currently: "Contributing to major open source projects",
@@ -30,26 +30,6 @@ const drake = {
 
 ---
 
-## 🏆 Open Source Contributions
-
-<div align="center">
-
-### 🛠️ Notable Projects Built
-
-| Project | Tech | Description |
-|:---|:---|:---|
-| **[Meetdy](https://github.com/chaudl113/meetdy)** | Rust, Whisper | Offline speech-to-text app |
-| **[CloakBrowser](https://github.com/chaudl113/CloakBrowser)** | Chromium | Stealth browser passing 30/30 bot detection |
-| **[CLIProxyAPI](https://github.com/chaudl113/CLIProxyAPI)** | Go | Wrap Gemini/Claude/Codex CLIs as API |
-| **[Auto-Claude](https://github.com/chaudl113/Auto-Claude)** | Python | Autonomous multi-session AI coding |
-| **[Serverless Blog](https://github.com/chaudl113/serverless-blog-platform)** | AWS, Java, React | Full-stack serverless platform |
-| **[Agent Config](https://github.com/chaudl113/agentconfig)** | TypeScript | AI agent configuration tool |
-| **[UptimeKit](https://github.com/chaudl113/UptimeKit)** | TypeScript | Uptime monitoring dashboard |
-| **[JHipster Svelte](https://github.com/chaudl113/generator-jhipster-svelte)** | Svelte, Java | Svelte blueprint for JHipster |
-
-</div>
-
----
 
 ## 🛠️ Tech Stack
 
@@ -103,19 +83,6 @@ const drake = {
 
 ---
 
-## 🎯 Bounty Hunting
-
-<div align="center">
-
-| Platform | Status | Link |
-|:---:|:---:|:---:|
-| 🎯 **Algora** | Active | [Profile](https://console.algora.io/profile/chaudl113) |
-| 🔥 **Opire** | Active | [Profile](https://opire.dev) |
-| 🐙 **GitHub** | Hunting | Issues & PRs |
-
-</div>
-
----
 
 ## 📈 Contribution Highlights
 
@@ -123,9 +90,6 @@ const drake = {
 
 ```
 ┌─────────────────────────────────────────────────┐
-│  🏢 Repos Contributed To:  9+ major projects    │
-│  ⭐ Combined Repo Stars:   170,000+             │
-│  📝 Open PRs:              7 active             │
 │  🔨 Languages Used:        8+                   │
 │  🏆 Total Contributions:   146+ (last year)     │
 └─────────────────────────────────────────────────┘

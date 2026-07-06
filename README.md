@@ -89,7 +89,6 @@ const drake = {
 
 ### 💬 *"I don't just write code — I ship solutions."*
 
-[![Upwork](https://img.shields.io/badge/Hire%20me%20on-Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0186f2ec9b7727bbed)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=chaudl113&color=blue&style=flat-square)
 

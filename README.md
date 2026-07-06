@@ -14,7 +14,6 @@
 ```typescript
 const drake = {
     role: "Full-Stack Developer",
-
     focus: ["TypeScript", "Python", "Java", "Go"],
     currently: "Contributing to major open source projects",
     available: true,  // hire me!
